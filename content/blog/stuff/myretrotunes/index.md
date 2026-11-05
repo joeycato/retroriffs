@@ -27,6 +27,6 @@ This time I wanted it to feel more immersive. Instead of a TV on a web page, you
 <img class="aligncenter" src="./2000s.webp" alt="" />
 <img class="aligncenter" src="./2010s.webp" alt="" />
 
-What’s your favorite decade of music?
+If you want a nice tutorial of the site, please check out Greta Loot's coverage [here](https://www.youtube.com/watch?v=_VeXe43Fqxo).
 
 [Launch MyRetroTunes](https://myretrotunes.com/)
