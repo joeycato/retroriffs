@@ -17,4 +17,4 @@ To clear each level, Gorch must collect all of the Orbs. Movement is automatic (
 
 [Play Space Hex!](https://www.gorch.com/games/spacehex/)
 
-🚀 **Update**: If you like to actually play the newly remastered version of this, that link is [here](https://spacehex.gorch.com)
+🚀 **Update**: If you'd like to actually play the newly remastered version of this game, that link is [here](https://spacehex.gorch.com)
