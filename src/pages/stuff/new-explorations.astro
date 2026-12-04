@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import socialImage from '../../assets/new-explorations.png'
+const pageTitle = 'New Explorations'
+const pageDescription = 'Recent experiments, prototypes, and creative detours.'
+const explorations = [
+  {
+    subtitle: 'An illustrated exploration of Paris, Texas.',
+    url: 'https://parisdrawn.gorch.com/',
+    image: 'https://parisdrawn.gorch.com/share.jpg',
+  },
+  {
+    subtitle: 'An interactive exploration of the 1916 Paris fire.',
+    url: 'https://fire.gorch.com/',
+    image: 'https://fire.gorch.com/share.jpg',
+  },
+  {
+    subtitle: 'A space-based, hexagon puzzle game.',
+    url: 'https://spacehex.gorch.com/',
+    image: 'https://spacehex.gorch.com/assets/social-card-C4ujlnnt.jpg',
+  },
+  {
+    subtitle: 'A neon midnight city-building toy.',
+    url: 'https://afterglow.gorch.com/',
+    image: 'https://afterglow.gorch.com/afterglow-share.png',
+  },
+]
+const siteUrl = Astro.site?.toString() || 'https://joeycato.com/'
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: pageTitle,
+  description: pageDescription,
+  url: new URL('/stuff/new-explorations/', siteUrl).href,
+  author: { '@type': 'Person', name: 'Joey Cato', url: siteUrl },
+}
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  image={socialImage}
+  imageAlt="New explorations by Joey Cato"
+  structuredData={structuredData}
+>
+  <main id="main-content" class="clearfix post-content-box">
+    <article class="article-page collection-page new-explorations-page">
+      <div class="page-content">
+        <div class="wrap-content">
+          <header class="header-page collection-header">
+            <h1 class="page-title">{pageTitle}</h1>
+            <p>{pageDescription}</p>
+          </header>
+          <div class="exploration-banners">
+            {explorations.map((exploration) => (
+              <a
+                class="exploration-banner"
+                href={exploration.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  class="exploration-banner-image"
+                  src={exploration.image}
+                  alt=""
+                  loading="lazy"
+                />
+                <span class="exploration-banner-copy">
+                  <span class="exploration-banner-subtitle">{exploration.subtitle}</span>
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+</BaseLayout>
